@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "title": "3G DIGITAL SOLUTIONS — Digital qui livre, à Kinshasa",
+    "description": "Sites, apps, branding, impression, événementiel et numérisation pour entreprises et institutions en RDC."
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "works": "Réalisations",
+    "why": "Pourquoi nous",
+    "contact": "Contact",
+    "cta": "Parler d’un projet",
+    "billing": "Facturation"
+  },
+  "hero": {
+    "eyebrow": "Kinshasa · République Démocratique du Congo",
+    "title": "Le digital qui se <see>voit</see>, se <measure>mesure</measure> et se <ship>livre</ship>",
+    "subtitle": "ENGINEERING IDEAS. DELIVERING IMPACT.",
+    "lead": "Sites, applications, identité, impression et événements : on cadre le besoin, on construit proprement, on met en ligne — sans jargon inutile ni délais fantômes.",
+    "ctaPrimary": "Lancer mon projet",
+    "ctaSecondary": "Voir ce qu’on fait"
+  },
+  "about": {
+    "label": "Qui sommes-nous",
+    "title": "3G DIGITAL SOLUTIONS, c’est une équipe ancrée à Kinshasa qui transforme une idée floue en outil concret. On vise le <method>clair</method>, on livre du <rigor>solide</rigor>, on reste <time>après le go-live</time>.",
+    "manifesto": "3G DIGITAL SOLUTIONS, c’est une équipe ancrée à Kinshasa qui transforme une idée floue en outil concret. On vise le clair, on livre du solide, on reste après le go-live.",
+    "method": "clair",
+    "rigor": "solide",
+    "time": "après le go-live",
+    "pillars": {
+      "01": {
+        "title": "Produit avant décor",
+        "text": "On commence par ce que vous devez gagner : clients, process, image — puis on dessine l’expérience autour."
+      },
+      "02": {
+        "title": "Code & craft",
+        "text": "Web, mobile, logiciels métier : stables, maintenables, pensés pour tenir dans la durée."
+      },
+      "03": {
+        "title": "Marque partout",
+        "text": "Du logo au print, de l’écran à l’événement : une présence cohérente, pas des pièces disjointes."
+      }
+    }
+  },
+  "services": {
+    "label": "Nos expertises",
+    "title": "Sept leviers, une même exigence de résultat",
+    "lead": "Pas de catalogue flou : chaque mission a un périmètre, des livrables et une date de sortie.",
+    "items": {
+      "web": {
+        "title": "Développement web & logiciels",
+        "text": "Sites qui convertissent, plateformes métier et APIs qui tiennent la charge — rapide, sécurisé, évolutif."
+      },
+      "mobile": {
+        "title": "Applications mobiles & solutions digitales",
+        "text": "Apps iOS/Android et outils digitaux pensés pour vos utilisateurs, pas pour une démo PowerPoint."
+      },
+      "design": {
+        "title": "Design graphique & branding",
+        "text": "Identité visuelle forte : logo, charte, supports — une marque qui se reconnaît en une seconde."
+      },
+      "print": {
+        "title": "Impression numérique & publicité",
+        "text": "Affiches, roll-ups, PLV et campagnes print qui collent à votre image, sans approximation."
+      },
+      "events": {
+        "title": "Événementiel digital",
+        "text": "Invitations, badges, accès et activations live : l’événement devient une expérience mesurable."
+      },
+      "it": {
+        "title": "Services informatiques & conseil",
+        "text": "Audit, stack, sécurité et choix techniques adaptés à votre réalité — pas à une slide générique."
+      },
+      "numerisation": {
+        "title": "Numérisation des organisations",
+        "text": "Entreprises, institutions, universités, commerces : on digitalise process, outils et présence en ligne pour sortir du papier et du bricolage."
+      }
+    }
+  },
+  "works": {
+    "label": "Réalisations",
+    "title": "Des projets sortis — pas des maquettes abandonnées",
+    "lead": "Sélection de missions où le brief est devenu un produit en ligne, une marque visible ou un événement qui a tenu.",
+    "cta": "Voir les réalisations"
+  },
+  "why": {
+    "label": "Pourquoi nous choisir",
+    "title": "Un studio digital à Kinshasa, pas une agence hors-sol",
+    "items": {
+      "01": {
+        "title": "On part de votre terrain",
+        "text": "Contraintes locales, budgets réels, utilisateurs concrets — pas une formule importée."
+      },
+      "02": {
+        "title": "Finition pro",
+        "text": "Design soigné, code propre, livraison qui tient quand on la met entre les mains du client."
+      },
+      "03": {
+        "title": "Zéro zone grise",
+        "text": "Périmètre écrit, délais tenables, réponses directes. Vous savez où on en est."
+      },
+      "04": {
+        "title": "On ne disparaît pas",
+        "text": "Après la mise en ligne : maintenance, évolutions, formation — le produit continue de vivre."
+      }
+    }
+  },
+  "process": {
+    "label": "Méthode",
+    "title": "Cinq étapes. Pas de surprise.",
+    "steps": {
+      "01": { "title": "Écoute & cadrage", "text": "On clarifie l’objectif, les contraintes et ce que « réussi » veut dire pour vous." },
+      "02": { "title": "Conception", "text": "Architecture, maquettes, direction artistique — validées avant d’écrire une ligne de trop." },
+      "03": { "title": "Développement", "text": "Build par itérations, tests, intégrations : vous voyez avancer, pas une boîte noire." },
+      "04": { "title": "Livraison", "text": "Mise en production, formation de vos équipes, transfert clair de ce qui a été livré." },
+      "05": { "title": "Suivi", "text": "Correctifs, nouvelles features, perf : on reste dans la boucle." }
+    }
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Les questions qu’on nous pose vraiment",
+    "items": {
+      "01": {
+        "q": "Vous faites quoi, concrètement ?",
+        "a": "Sites et apps, branding, print, événementiel digital, conseil IT et numérisation d’organisations — du premier échange jusqu’à la mise en ligne."
+      },
+      "02": {
+        "q": "Uniquement à Kinshasa ?",
+        "a": "On est basés à Kinshasa. On travaille aussi en remote quand le projet s’y prête."
+      },
+      "03": {
+        "q": "Comment on démarre ?",
+        "a": "Un appel ou un message WhatsApp, un brief court, puis une proposition : périmètre, planning, investissement. Pas de devis flou."
+      },
+      "04": {
+        "q": "Et après la livraison ?",
+        "a": "Oui : maintenance, évolutions, formation. On reste disponibles pour faire évoluer le produit après la livraison."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Vous avez un projet. On a une méthode.",
+    "lead": "Décrivez le besoin en quelques lignes. On revient avec une proposition claire — périmètre, délais, budget.",
+    "form": {
+      "name": "Nom complet",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "company": "Entreprise",
+      "message": "Message",
+      "submit": "Envoyer la demande",
+      "success": "Merci. Votre message est bien reçu — on revient vers vous rapidement.",
+      "error": "Envoi impossible pour le moment. Réessayez ou écrivez-nous / WhatsApp."
+    },
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "rights": "Tous droits réservés.",
+    "tagline": "Digital qui livre — Kinshasa."
+  },
+  "billing": {
+    "title": "Espace facturation",
+    "subtitle": "Accès réservé",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "submit": "Se connecter",
+    "back": "Retour au site"
+  }
+}

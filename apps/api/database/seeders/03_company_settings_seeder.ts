@@ -1,0 +1,31 @@
+import { BaseSeeder } from '@adonisjs/lucid/seeders'
+import CompanySetting from '#models/company_setting'
+import Tax from '#models/tax'
+
+export default class extends BaseSeeder {
+  /**
+   * Doit s'exécuter après 02_tax_seeder (référence la TVA par défaut).
+   */
+  async run() {
+    const existing = await CompanySetting.current()
+    if (existing) return
+
+    const tva = await Tax.findBy('name', 'TVA')
+
+    await CompanySetting.create({
+      companyName: '3G Digital Solutions',
+      legalName: '3G Digital Solutions',
+      country: 'RDC',
+      email: 'contact@3gdigitalsolutions.com',
+      rccm: 'CD/KNG/RCCM/26-B-1501',
+      idNat: '01-F4300-N98456X',
+      taxId: 'A2616429T',
+      defaultCurrency: 'USD',
+      defaultTaxId: tva?.id ?? null,
+      defaultPaymentTermsDays: 30,
+      invoicePrefix: 'FAC',
+      proformaPrefix: 'PRO',
+      invoiceFooter: 'Merci pour votre confiance.',
+    })
+  }
+}

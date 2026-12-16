@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "title": "3G DIGITAL SOLUTIONS — Digital that ships, in Kinshasa",
+    "description": "Websites, apps, branding, print, events and digitalization for companies and institutions in the DRC."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "works": "Work",
+    "why": "Why us",
+    "contact": "Contact",
+    "cta": "Talk about a project",
+    "billing": "Billing"
+  },
+  "hero": {
+    "eyebrow": "Kinshasa · Democratic Republic of the Congo",
+    "title": "Digital you can <see>see</see>, <measure>measure</measure> and <ship>ship</ship>",
+    "subtitle": "ENGINEERING IDEAS. DELIVERING IMPACT.",
+    "lead": "Websites, apps, identity, print and events: we frame the need, build it clean, and go live — no empty jargon, no phantom timelines.",
+    "ctaPrimary": "Start my project",
+    "ctaSecondary": "See what we build"
+  },
+  "about": {
+    "label": "Who we are",
+    "title": "3G DIGITAL SOLUTIONS is a Kinshasa-based team that turns a fuzzy idea into a working tool. We aim for <method>clarity</method>, ship something <rigor>solid</rigor>, and stay <time>after go-live</time>.",
+    "manifesto": "3G DIGITAL SOLUTIONS is a Kinshasa-based team that turns a fuzzy idea into a working tool. We aim for clarity, ship something solid, and stay after go-live.",
+    "method": "clarity",
+    "rigor": "solid",
+    "time": "after go-live",
+    "pillars": {
+      "01": {
+        "title": "Product before polish",
+        "text": "We start with what you need to win — clients, process, brand — then design the experience around it."
+      },
+      "02": {
+        "title": "Code & craft",
+        "text": "Web, mobile, business software: stable, maintainable, built to last."
+      },
+      "03": {
+        "title": "Brand everywhere",
+        "text": "From logo to print, screen to live event: one coherent presence, not scattered pieces."
+      }
+    }
+  },
+  "services": {
+    "label": "Expertise",
+    "title": "Seven levers, one bar for results",
+    "lead": "No vague catalog: every engagement has a scope, deliverables and a ship date.",
+    "items": {
+      "web": {
+        "title": "Web & software development",
+        "text": "Sites that convert, business platforms and APIs that hold up — fast, secure, ready to grow."
+      },
+      "mobile": {
+        "title": "Mobile apps & digital solutions",
+        "text": "iOS/Android apps and digital tools built for real users, not a slide deck demo."
+      },
+      "design": {
+        "title": "Graphic design & branding",
+        "text": "A sharp visual identity: logo, system, assets — a brand you recognize in a second."
+      },
+      "print": {
+        "title": "Digital printing & advertising",
+        "text": "Posters, roll-ups, POS and print campaigns that match your brand — no guesswork."
+      },
+      "events": {
+        "title": "Digital events",
+        "text": "Invites, badges, access and live activations: the event becomes a measurable experience."
+      },
+      "it": {
+        "title": "IT services & consulting",
+        "text": "Audits, stack choices, security and tech advice fitted to your reality — not a generic slide."
+      },
+      "numerisation": {
+        "title": "Organization digitalization",
+        "text": "Companies, institutions, universities, shops: we digitize processes, tools and online presence so you leave paper and patchwork behind."
+      }
+    }
+  },
+  "works": {
+    "label": "Selected work",
+    "title": "Projects that shipped — not abandoned mockups",
+    "lead": "A selection of missions where the brief became a live product, a visible brand or an event that held.",
+    "cta": "View the work"
+  },
+  "why": {
+    "label": "Why choose us",
+    "title": "A digital studio in Kinshasa — not a floating agency",
+    "items": {
+      "01": {
+        "title": "We start from your ground",
+        "text": "Local constraints, real budgets, real users — not an imported template."
+      },
+      "02": {
+        "title": "Pro finish",
+        "text": "Careful design, clean code, delivery that holds when it reaches your clients."
+      },
+      "03": {
+        "title": "No grey zones",
+        "text": "Written scope, workable deadlines, straight answers. You always know where things stand."
+      },
+      "04": {
+        "title": "We don’t vanish",
+        "text": "After launch: maintenance, iterations, training — the product keeps living."
+      }
+    }
+  },
+  "process": {
+    "label": "Method",
+    "title": "Five steps. No surprises.",
+    "steps": {
+      "01": { "title": "Listen & frame", "text": "We clarify the goal, constraints and what “done well” means for you." },
+      "02": { "title": "Design", "text": "Architecture, mockups, art direction — validated before we write a line too many." },
+      "03": { "title": "Build", "text": "Iterative builds, tests, integrations: you see progress, not a black box." },
+      "04": { "title": "Ship", "text": "Go-live, team training, a clear handoff of what was delivered." },
+      "05": { "title": "Support", "text": "Fixes, new features, performance: we stay in the loop." }
+    }
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Questions people actually ask",
+    "items": {
+      "01": {
+        "q": "What do you actually do?",
+        "a": "Sites and apps, branding, print, digital events, IT consulting and organization digitalization — from first chat to go-live."
+      },
+      "02": {
+        "q": "Kinshasa only?",
+        "a": "We’re based in Kinshasa. We also work remotely when the project fits."
+      },
+      "03": {
+        "q": "How do we start?",
+        "a": "A call or WhatsApp, a short brief, then a proposal: scope, timeline, investment. No fuzzy quote."
+      },
+      "04": {
+        "q": "And after delivery?",
+        "a": "Yes: maintenance, iterations, training. We stay available to evolve the product after delivery."
+      }
+    }
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "You have a project. We have a method.",
+    "lead": "Describe the need in a few lines. We’ll come back with a clear proposal — scope, timeline, budget.",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company",
+      "message": "Message",
+      "submit": "Send request",
+      "success": "Thanks. Message received — we’ll get back to you soon.",
+      "error": "Couldn’t send right now. Try again or reach us by email / WhatsApp."
+    },
+    "whatsapp": "WhatsApp"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "tagline": "Digital that ships — Kinshasa."
+  },
+  "billing": {
+    "title": "Billing workspace",
+    "subtitle": "Restricted access",
+    "email": "Email",
+    "password": "Password",
+    "submit": "Sign in",
+    "back": "Back to website"
+  }
+}

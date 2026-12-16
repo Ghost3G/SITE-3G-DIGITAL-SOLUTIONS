@@ -1,0 +1,25 @@
+{
+  "name": "3g-digital-solutions",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Site web institutionnel et module de facturation — 3G DIGITAL SOLUTIONS",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "dev:web": "pnpm --filter @3gds/web dev",
+    "dev:api": "pnpm --filter @3gds/api dev",
+    "build:web": "pnpm --filter @3gds/web build",
+    "build:api": "pnpm --filter @3gds/api build"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2",
+    "turbo": "^2.3.3",
+    "typescript": "5.8.3"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  }
+}
