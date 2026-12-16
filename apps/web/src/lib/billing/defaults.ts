@@ -15,6 +15,8 @@ export const defaultCompany: CompanyProfile = {
   taxId: company.taxId,
   invoicePrefix: 'FAC',
   proformaPrefix: 'PRO',
+  bankName: 'Equity Bank',
+  bankAccount: '511100128910756',
   defaultCurrency: 'USD',
   defaultTaxPercent: 16,
   defaultValidityDays: 15,

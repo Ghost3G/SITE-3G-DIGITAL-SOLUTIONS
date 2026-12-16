@@ -140,6 +140,12 @@ export function DocumentPreview({ doc, company }: Props) {
               <li>Paiement : {doc.paymentTerms}</li>
               <li>Délai d’exécution : {doc.executionDelay}</li>
               <li>Validité de l’offre : {doc.validityDays} jours</li>
+              {company.bankName || company.bankAccount ? (
+                <li>
+                  Compte bancaire : {company.bankName || 'Equity Bank'}
+                  {company.bankAccount ? ` · ${company.bankAccount}` : null}
+                </li>
+              ) : null}
               {doc.notes ? <li>{doc.notes}</li> : null}
             </ul>
           </div>
@@ -187,6 +193,11 @@ export function DocumentPreview({ doc, company }: Props) {
           <p>
             RCCM : {company.rccm} · ID.NAT : {company.idNat} · N° IMPÔT : {company.taxId}
           </p>
+          {company.bankAccount ? (
+            <p>
+              {company.bankName || 'Equity Bank'} · Compte {company.bankAccount}
+            </p>
+          ) : null}
         </footer>
       </div>
     </article>

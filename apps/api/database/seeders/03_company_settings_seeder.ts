@@ -25,6 +25,8 @@ export default class extends BaseSeeder {
       defaultPaymentTermsDays: 30,
       invoicePrefix: 'FAC',
       proformaPrefix: 'PRO',
+      bankName: 'Equity Bank',
+      bankAccount: '511100128910756',
       invoiceFooter: 'Merci pour votre confiance.',
     })
   }

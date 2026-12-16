@@ -117,6 +117,8 @@ export async function fetchCompanySettings(): Promise<CompanyProfile> {
       taxId: string | null;
       invoicePrefix: string;
       proformaPrefix: string;
+      bankName: string | null;
+      bankAccount: string | null;
       defaultCurrency: Currency;
       defaultPaymentTermsDays: number;
       invoiceFooter: string | null;
@@ -134,6 +136,8 @@ export async function fetchCompanySettings(): Promise<CompanyProfile> {
       taxId: raw.taxId || defaultCompany.taxId,
       invoicePrefix: raw.invoicePrefix || defaultCompany.invoicePrefix,
       proformaPrefix: raw.proformaPrefix || defaultCompany.proformaPrefix,
+      bankName: raw.bankName || defaultCompany.bankName,
+      bankAccount: raw.bankAccount || defaultCompany.bankAccount,
       defaultCurrency: raw.defaultCurrency || defaultCompany.defaultCurrency,
       defaultValidityDays: raw.defaultPaymentTermsDays || defaultCompany.defaultValidityDays,
       tagline: defaultCompany.tagline,
@@ -159,6 +163,8 @@ export async function saveCompanySettings(profile: CompanyProfile) {
       taxId: profile.taxId,
       invoicePrefix: profile.invoicePrefix,
       proformaPrefix: profile.proformaPrefix,
+      bankName: profile.bankName,
+      bankAccount: profile.bankAccount,
       defaultCurrency: profile.defaultCurrency,
       defaultPaymentTermsDays: profile.defaultValidityDays,
     }),

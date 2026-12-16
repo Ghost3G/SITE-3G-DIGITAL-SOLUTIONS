@@ -53,6 +53,8 @@ export type CompanyProfile = {
   taxId: string;
   invoicePrefix: string;
   proformaPrefix: string;
+  bankName: string;
+  bankAccount: string;
   defaultCurrency: Currency;
   defaultTaxPercent: number;
   defaultValidityDays: number;

@@ -303,6 +303,8 @@ export function BillingWorkspace() {
                 ['taxId', 'N° IMPÔT'],
                 ['invoicePrefix', 'Préfixe facture'],
                 ['proformaPrefix', 'Préfixe pro forma'],
+                ['bankName', 'Banque'],
+                ['bankAccount', 'N° de compte'],
               ] as const
             ).map(([key, label]) => (
               <label key={key} className="block space-y-1.5">
