@@ -11,8 +11,8 @@ export default async function AboutPage({ params }: Props) {
 
   return (
     <>
-      <PageHero label={t('label')} title="3G DIGITAL SOLUTIONS" lead={t('pillars.01.text')} />
-      <AboutTeaser />
+      <PageHero label={t('label')} title="3G DIGITAL SOLUTIONS" lead={t('storyLead')} />
+      <AboutTeaser showStory />
     </>
   );
 }

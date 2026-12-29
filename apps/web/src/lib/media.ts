@@ -8,6 +8,7 @@ export const serviceImages: Record<ServiceKey, string> = {
   events: '/brand/work-event.jpg',
   it: '/brand/service-it.jpg',
   numerisation: '/brand/service-numerisation.jpg',
+  automobile: '/brand/garage/lc300.jpg',
 };
 
 export const workImages = [
@@ -18,23 +19,25 @@ export const workImages = [
 ];
 
 export const marqueeItemsFr = [
-  'Sites qui convertissent',
-  'Apps qui tiennent',
-  'Marques visibles',
-  'Print sans flou',
-  'Événements mesurables',
-  'IT sans jargon',
-  'Numérisation réelle',
+  'Design graphique',
+  'Direction artistique',
+  'Branding',
+  'Sites & logiciels',
+  'Full stack',
+  'Garage 3G AUTO',
+  'OBD2 · Autel',
+  'Mécanique · Carrosserie',
   'Kinshasa',
 ];
 
 export const marqueeItemsEn = [
-  'Sites that convert',
-  'Apps that hold up',
-  'Visible brands',
-  'Print with intent',
-  'Measurable events',
-  'IT without jargon',
-  'Real digitalization',
+  'Graphic design',
+  'Art direction',
+  'Branding',
+  'Web & software',
+  'Full stack',
+  '3G AUTO garage',
+  'OBD2 · Autel',
+  'Mechanics · Bodywork',
   'Kinshasa',
 ];

@@ -1,163 +1,421 @@
 {
   "meta": {
-    "title": "3G DIGITAL SOLUTIONS — Digital qui livre, à Kinshasa",
-    "description": "Sites, apps, branding, impression, événementiel et numérisation pour entreprises et institutions en RDC."
+    "title": "3G DIGITAL SOLUTIONS — Votre partenaire digital à Kinshasa",
+    "description": "Sites, apps, branding, IT, numérisation et électronique automobile à Kinshasa. Une société qui livre — périmètre clair, délais tenus, résultats mesurables."
   },
   "nav": {
     "home": "Accueil",
-    "about": "À propos",
+    "about": "La société",
     "services": "Services",
+    "garage": "Garage",
     "works": "Réalisations",
-    "why": "Pourquoi nous",
+    "why": "Pourquoi 3G",
     "contact": "Contact",
-    "cta": "Parler d’un projet",
-    "billing": "Facturation"
+    "cta": "Obtenir mon devis",
+    "billing": "Facturation",
+    "industrial": "Industrie"
   },
   "hero": {
-    "eyebrow": "Kinshasa · République Démocratique du Congo",
-    "title": "Le digital qui se <see>voit</see>, se <measure>mesure</measure> et se <ship>livre</ship>",
-    "subtitle": "ENGINEERING IDEAS. DELIVERING IMPACT.",
-    "lead": "Sites, applications, identité, impression et événements : on cadre le besoin, on construit proprement, on met en ligne — sans jargon inutile ni délais fantômes.",
-    "ctaPrimary": "Lancer mon projet",
-    "ctaSecondary": "Voir ce qu’on fait"
+    "eyebrow": "Partenaire digital · Kinshasa, RDC",
+    "ctaPrimary": "Obtenir mon devis",
+    "ctaSecondary": "Voir ce qu’on livre",
+    "slides": {
+      "design": {
+        "tag": "Design graphique",
+        "title": "Une image qui <see>vend</see>, une marque qu’on <measure>retient</measure>",
+        "lead": "Identité, supports et direction artistique : on construit une présence visuelle qui inspire confiance et fait choisir votre offre — pas juste « joli ».",
+        "panel": "Graphisme · Identité · Print",
+        "caption": "Design qui convertit"
+      },
+      "dev": {
+        "tag": "Développement",
+        "title": "Des outils digitaux qui <see>travaillent</see> pour votre <measure>chiffre</measure>",
+        "lead": "Sites, apps et logiciels métier : stables, rapides, prêts pour un usage réel. Moins de friction, plus de clients traités, plus de contrôle.",
+        "panel": "Web · Apps · Full stack",
+        "caption": "Livré. Utilisé. Rentable."
+      },
+      "brand": {
+        "tag": "Branding & print",
+        "title": "Votre marque, <see>visible</see> partout où ça <measure>compte</measure>",
+        "lead": "Logo, charte, affiches, PLV : une identité cohérente écran et terrain. Vos clients vous reconnaissent dès le premier regard — et vos équipes parlent d’une seule voix.",
+        "panel": "Branding · Print · Campagne",
+        "caption": "Présence. Crédibilité. Impact."
+      },
+      "it": {
+        "tag": "IT & numérisation",
+        "title": "Des systèmes qui <see>accélèrent</see> vos équipes, pas qui les <measure>freinent</measure>",
+        "lead": "Réseaux, maintenance, outils et digitalisation : on retire ce qui ralentit vos opérations et on met en place ce qui fait gagner du temps chaque jour.",
+        "panel": "IT · Process · Numérisation",
+        "caption": "Opérations sous contrôle"
+      },
+      "auto": {
+        "tag": "Garage 3G AUTO",
+        "title": "Électronique, mécanique et carrosserie — <see>un seul</see> <measure>atelier</measure>",
+        "lead": "Notre garage prend en charge l’électronique embarquée, la mécanique de pointe avec les nouvelles technologies, et la carrosserie. Diagnostic net, intervention propre.",
+        "panel": "Garage · Atelier · Carrosserie",
+        "caption": "Diagnostiquer. Réparer. Restituer."
+      }
+    }
   },
-  "about": {
-    "label": "Qui sommes-nous",
-    "title": "3G DIGITAL SOLUTIONS, c’est une équipe ancrée à Kinshasa qui transforme une idée floue en outil concret. On vise le <method>clair</method>, on livre du <rigor>solide</rigor>, on reste <time>après le go-live</time>.",
-    "manifesto": "3G DIGITAL SOLUTIONS, c’est une équipe ancrée à Kinshasa qui transforme une idée floue en outil concret. On vise le clair, on livre du solide, on reste après le go-live.",
-    "method": "clair",
-    "rigor": "solide",
-    "time": "après le go-live",
-    "pillars": {
+  "design": {
+    "label": "Design graphique",
+    "title": "Le design qui fait vendre — pas celui qui fait joli",
+    "lead": "Identité, print, motion et direction artistique : on crée des marques qui se remarquent, se retiennent, et se déclinent partout où vous avez besoin d’exister.",
+    "items": {
       "01": {
-        "title": "Produit avant décor",
-        "text": "On commence par ce que vous devez gagner : clients, process, image — puis on dessine l’expérience autour."
+        "title": "Identité & branding",
+        "text": "Logo, charte, typo, couleurs : un système de marque clair. Vos supports parlent d’une seule voix — et renforcent la confiance."
       },
       "02": {
-        "title": "Code & craft",
-        "text": "Web, mobile, logiciels métier : stables, maintenables, pensés pour tenir dans la durée."
+        "title": "Supports & print",
+        "text": "Affiches, PLV, catalogues, roll-ups : finition pro, message clair. Ce que vos clients touchent doit aussi convertir."
       },
       "03": {
-        "title": "Marque partout",
-        "text": "Du logo au print, de l’écran à l’événement : une présence cohérente, pas des pièces disjointes."
+        "title": "Direction artistique",
+        "text": "Concept, moodboards, cohérence sur campagnes et événements. Une image maîtrisée = une offre plus crédible."
+      },
+      "04": {
+        "title": "Motion & image",
+        "text": "Montage, after-effects, photo : du contenu qui attire l’attention sans diluer votre niveau graphique."
+      }
+    },
+    "tools": "Photoshop · Illustrator · InDesign · Affinity · Premiere · After Effects · DaVinci · CorelDRAW · Final Cut",
+    "cta": "Lancer mon projet branding"
+  },
+  "audiences": {
+    "label": "Pour qui",
+    "title": "On équipe ceux qui ont besoin de résultats — pas de décor",
+    "lead": "Chaque mission vise un gain concret : plus de clients, plus de clarté, plus de vitesse opérationnelle.",
+    "items": {
+      "01": {
+        "title": "Entreprises & commerces",
+        "text": "Site qui convertit, identité qui rassure, outils qui fluidifient le quotidien. Adapté à votre marché et à votre rythme."
+      },
+      "02": {
+        "title": "Institutions & organisations",
+        "text": "Plateformes et process digitaux fiables, avec la rigueur attendue côté suivi, traçabilité et conformité."
+      },
+      "03": {
+        "title": "Événements & activations",
+        "text": "Parcours digitaux et supports live qui rendent votre événement pro, fluide et mesurable — du premier invite au dernier badge."
+      },
+      "04": {
+        "title": "Particuliers & flottes",
+        "text": "Notre garage 3G AUTO : électronique, mécanique de pointe et carrosserie — pour véhicules perso et flottes."
+      }
+    }
+  },
+  "about": {
+    "label": "La société",
+    "title": "Une société digitale à Kinshasa : design, développement, IT et électronique auto — pour des résultats <method>mesurables</method>, une exécution <rigor>pro</rigor>, un suivi <time>après livraison</time>.",
+    "manifesto": "Une société digitale à Kinshasa : tout le digital utile, sous le même toit.",
+    "story": "3G DIGITAL SOLUTIONS accompagne entreprises, institutions, commerces et garages à Kinshasa. Direction artistique, produits digitaux, IT et électronique automobile : une capacité bout-en-bout, structurée comme une vraie société — périmètre clair, livrables net, relation dans la durée. Plus de dix ans d’expérience terrain, au service de vos objectifs business.",
+    "storyLead": "Vous gagnez un interlocuteur unique. On gère la complexité. Vous gardez le contrôle.",
+    "credentials": {
+      "01": {
+        "value": "10+",
+        "label": "Années d’expérience"
+      },
+      "02": {
+        "value": "8",
+        "label": "Domaines d’expertise"
+      },
+      "03": {
+        "value": "B2B",
+        "label": "Entreprises & institutions"
+      },
+      "04": {
+        "value": "RDC",
+        "label": "Basés à Kinshasa"
+      }
+    },
+    "method": "mesurables",
+    "rigor": "pro",
+    "time": "après livraison",
+    "pillars": {
+      "01": {
+        "title": "Design graphique & marque",
+        "text": "Une image cohérente qui porte votre positionnement — et qui aide à vendre avant même le premier appel."
+      },
+      "02": {
+        "title": "Produits digitaux",
+        "text": "Sites, apps et plateformes métier conçus pour être utilisés au quotidien — pas pour une démo d’une journée."
+      },
+      "03": {
+        "title": "Systèmes & numérisation",
+        "text": "IT et process modernisés : vos équipes gagnent en vitesse, en fiabilité et en visibilité."
       }
     }
   },
   "services": {
-    "label": "Nos expertises",
-    "title": "Sept leviers, une même exigence de résultat",
-    "lead": "Pas de catalogue flou : chaque mission a un périmètre, des livrables et une date de sortie.",
+    "label": "Nos services",
+    "title": "Ce qu’on livre — pour faire avancer votre business",
+    "lead": "Digital, design, IT et notre garage. Chaque mission a un périmètre, des livrables et un calendrier. Vous savez ce que vous achetez.",
+    "cta": "Demander un devis sur ce service",
+    "garageCta": "Voir le garage",
     "items": {
       "web": {
-        "title": "Développement web & logiciels",
-        "text": "Sites qui convertissent, plateformes métier et APIs qui tiennent la charge — rapide, sécurisé, évolutif."
+        "title": "Sites web & logiciels métier",
+        "text": "Sites et outils internes qui accélèrent vos ventes et vos opérations. Clair pour vos clients, efficace pour vos équipes."
       },
       "mobile": {
-        "title": "Applications mobiles & solutions digitales",
-        "text": "Apps iOS/Android et outils digitaux pensés pour vos utilisateurs, pas pour une démo PowerPoint."
+        "title": "Applications & solutions digitales",
+        "text": "Apps et parcours digitaux prêts pour un usage réel — adoption rapide, moins de friction, plus de valeur."
       },
       "design": {
-        "title": "Design graphique & branding",
-        "text": "Identité visuelle forte : logo, charte, supports — une marque qui se reconnaît en une seconde."
+        "title": "Branding & design graphique",
+        "text": "Identité et supports qui renforcent votre crédibilité. Du concept à la production, une marque qui se distingue."
       },
       "print": {
         "title": "Impression numérique & publicité",
-        "text": "Affiches, roll-ups, PLV et campagnes print qui collent à votre image, sans approximation."
+        "text": "Affiches, PLV, roll-ups et campagnes print : votre message sort de l’écran et travaille sur le terrain."
       },
       "events": {
         "title": "Événementiel digital",
-        "text": "Invitations, badges, accès et activations live : l’événement devient une expérience mesurable."
+        "text": "Invitations, badges, accès et activations : un événement maîtrisé, plus fluide, plus professionnel."
       },
       "it": {
-        "title": "Services informatiques & conseil",
-        "text": "Audit, stack, sécurité et choix techniques adaptés à votre réalité — pas à une slide générique."
+        "title": "Informatique & conseil IT",
+        "text": "Réseaux, maintenance, sécurité et choix techniques : un SI qui sert le business, pas l’inverse."
       },
       "numerisation": {
-        "title": "Numérisation des organisations",
-        "text": "Entreprises, institutions, universités, commerces : on digitalise process, outils et présence en ligne pour sortir du papier et du bricolage."
+        "title": "Numérisation d’organisations",
+        "text": "Process, outils et présence en ligne modernisés — pour entreprises, institutions, universités et commerces."
+      },
+      "automobile": {
+        "title": "Garage 3G AUTO",
+        "text": "Électronique automobile, mécanique de pointe avec les nouvelles technologies, et carrosserie. Un atelier complet, du diagnostic à la restitution."
       }
     }
   },
   "works": {
     "label": "Réalisations",
-    "title": "Des projets sortis — pas des maquettes abandonnées",
-    "lead": "Sélection de missions où le brief est devenu un produit en ligne, une marque visible ou un événement qui a tenu.",
-    "cta": "Voir les réalisations"
-  },
-  "why": {
-    "label": "Pourquoi nous choisir",
-    "title": "Un studio digital à Kinshasa, pas une agence hors-sol",
-    "items": {
-      "01": {
-        "title": "On part de votre terrain",
-        "text": "Contraintes locales, budgets réels, utilisateurs concrets — pas une formule importée."
+    "title": "Des missions livrées — pas des maquettes oubliées",
+    "lead": "Branding, plateformes, systèmes IT et activations : du brief au résultat visible, avec un impact business.",
+    "cta": "Voir les réalisations",
+    "projects": {
+      "web": {
+        "title": "Plateformes & produits web",
+        "tag": "Web · Produit",
+        "text": "Sites et outils digitaux mis en production pour des organisations qui avaient besoin d’exister — et de convertir — en ligne."
       },
-      "02": {
-        "title": "Finition pro",
-        "text": "Design soigné, code propre, livraison qui tient quand on la met entre les mains du client."
+      "brand": {
+        "title": "Identité & direction artistique",
+        "tag": "Marque · Print",
+        "text": "Systèmes de marque et supports qui donnent une présence crédible aux équipes commerciales et créatives."
       },
-      "03": {
-        "title": "Zéro zone grise",
-        "text": "Périmètre écrit, délais tenables, réponses directes. Vous savez où on en est."
+      "app": {
+        "title": "Outils métier & process digitaux",
+        "tag": "IT · Organisation",
+        "text": "Interfaces et systèmes qui sécurisent les opérations et réduisent les pertes de temps."
       },
-      "04": {
-        "title": "On ne disparaît pas",
-        "text": "Après la mise en ligne : maintenance, évolutions, formation — le produit continue de vivre."
+      "event": {
+        "title": "Activations & expériences live",
+        "tag": "Événementiel",
+        "text": "Dispositifs digitaux qui rendent un événement plus fluide, plus pro, plus mesurable."
       }
     }
   },
+  "why": {
+    "label": "Pourquoi 3G",
+    "title": "Un partenaire qui pousse le projet — pas un prestataire qui disparaît",
+    "items": {
+      "01": {
+        "title": "Une offre complète",
+        "text": "Marque, produit digital, IT et auto dans la même structure : moins d’interlocuteurs, plus de cohérence, un seul responsable du résultat."
+      },
+      "02": {
+        "title": "Capacité de direction",
+        "text": "On cadre, on priorise, on livre sous contrainte. Vous avancez avec un planning et des jalons — pas des promesses vagues."
+      },
+      "03": {
+        "title": "Ancrage local",
+        "text": "Kinshasa, clients RDC, contraintes réelles : on construit pour votre terrain, vos délais et votre budget."
+      },
+      "04": {
+        "title": "Relation dans la durée",
+        "text": "Maintenance, évolutions, formation : on reste après la mise en ligne. Votre investissement continue de produire."
+      }
+    }
+  },
+  "sectors": {
+    "label": "Secteurs",
+    "title": "Des environnements qu’on connaît — et qu’on fait progresser",
+    "items": [
+      "Commerce & distribution",
+      "Création & communication",
+      "Services & industrie",
+      "Institutions",
+      "Événementiel",
+      "Automobile & électronique embarquée"
+    ]
+  },
   "process": {
     "label": "Méthode",
-    "title": "Cinq étapes. Pas de surprise.",
+    "title": "Simple : on clarifie, on propose, on livre",
     "steps": {
-      "01": { "title": "Écoute & cadrage", "text": "On clarifie l’objectif, les contraintes et ce que « réussi » veut dire pour vous." },
-      "02": { "title": "Conception", "text": "Architecture, maquettes, direction artistique — validées avant d’écrire une ligne de trop." },
-      "03": { "title": "Développement", "text": "Build par itérations, tests, intégrations : vous voyez avancer, pas une boîte noire." },
-      "04": { "title": "Livraison", "text": "Mise en production, formation de vos équipes, transfert clair de ce qui a été livré." },
-      "05": { "title": "Suivi", "text": "Correctifs, nouvelles features, perf : on reste dans la boucle." }
+      "01": {
+        "title": "Brief & cadrage",
+        "text": "Objectifs business, contraintes, budget et critères de succès — écrits noir sur blanc. Pas d’ambiguïté."
+      },
+      "02": {
+        "title": "Proposition",
+        "text": "Périmètre, planning et investissement clairs. Vous validez avant qu’on construise. Zéro surprise."
+      },
+      "03": {
+        "title": "Conception & build",
+        "text": "Design et développement par étapes visibles. Vous suivez l’avancement, vous validez les jalons."
+      },
+      "04": {
+        "title": "Mise en production",
+        "text": "Lancement, formation de vos équipes, transfert de ce qui a été livré. Prêt à l’usage."
+      },
+      "05": {
+        "title": "Accompagnement",
+        "text": "Support, évolutions et optimisation. La relation continue — parce que le résultat doit tenir dans le temps."
+      }
     }
   },
   "faq": {
     "label": "FAQ",
-    "title": "Les questions qu’on nous pose vraiment",
+    "title": "Les questions qu’on nous pose avant de signer",
     "items": {
       "01": {
-        "q": "Vous faites quoi, concrètement ?",
-        "a": "Sites et apps, branding, print, événementiel digital, conseil IT et numérisation d’organisations — du premier échange jusqu’à la mise en ligne."
+        "q": "Vous intervenez pour quels types de clients ?",
+        "a": "Entreprises, commerces, institutions, garages et organisations qui ont besoin de digital, d’outils métier, de numérisation — ou d’électronique / diagnostic automobile. Si le besoin est clair, on peut livrer."
+      },
+      "05": {
+        "q": "Vous avez un garage ?",
+        "a": "Oui. 3G AUTO : électronique (OBD2 Autel et autres marques, clés, calculateurs), mécanique de pointe et carrosserie. Devis et facture atelier dédiés."
       },
       "02": {
-        "q": "Uniquement à Kinshasa ?",
-        "a": "On est basés à Kinshasa. On travaille aussi en remote quand le projet s’y prête."
+        "q": "Comment se passe un devis ?",
+        "a": "Un échange court (appel ou WhatsApp), un brief, puis une proposition avec périmètre, délais et budget. Pas de devis flou. Vous savez exactement ce que vous validez."
       },
       "03": {
-        "q": "Comment on démarre ?",
-        "a": "Un appel ou un message WhatsApp, un brief court, puis une proposition : périmètre, planning, investissement. Pas de devis flou."
+        "q": "Travaillez-vous uniquement à Kinshasa ?",
+        "a": "Nous sommes basés à Kinshasa. Nous accompagnons aussi des clients à distance selon le projet — avec le même niveau d’exigence."
       },
       "04": {
-        "q": "Et après la livraison ?",
-        "a": "Oui : maintenance, évolutions, formation. On reste disponibles pour faire évoluer le produit après la livraison."
+        "q": "Assurez-vous le suivi après livraison ?",
+        "a": "Oui : maintenance, évolutions et formation. Un produit digital ou un système déployé doit continuer à produire de la valeur."
       }
     }
   },
+  "stickyCta": {
+    "quote": "Obtenir mon devis",
+    "whatsapp": "WhatsApp",
+    "industrial": "Demander une intervention"
+  },
   "contact": {
     "label": "Contact",
-    "title": "Vous avez un projet. On a une méthode.",
-    "lead": "Décrivez le besoin en quelques lignes. On revient avec une proposition claire — périmètre, délais, budget.",
+    "title": "Parlez-nous de votre projet — on revient avec une proposition claire",
+    "lead": "Décrivez le besoin. 3G DIGITAL SOLUTIONS vous répond avec un périmètre, des délais et un investissement. Pas de flou. Pas d’attente inutile.",
+    "asideTitle": "Coordonnées société",
+    "asideLead": "Réponse rapide par WhatsApp ou e-mail. On traite les demandes sérieuses en priorité.",
+    "responseTime": "Réponse sous 24 h ouvrées — en général bien plus vite sur WhatsApp.",
+    "ctaWhatsapp": "Écrire maintenant sur WhatsApp",
+    "digitalPhone": "Digital · 089",
+    "garagePhone": "Garage · 082",
     "form": {
       "name": "Nom complet",
-      "email": "E-mail",
+      "email": "E-mail professionnel",
       "phone": "Téléphone",
-      "company": "Entreprise",
-      "message": "Message",
-      "submit": "Envoyer la demande",
-      "success": "Merci. Votre message est bien reçu — on revient vers vous rapidement.",
-      "error": "Envoi impossible pour le moment. Réessayez ou écrivez-nous / WhatsApp."
+      "company": "Entreprise / organisation",
+      "service": "Service concerné",
+      "servicePlaceholder": "Choisir un service",
+      "serviceOther": "Autre / plusieurs besoins",
+      "timeline": "Délai souhaité",
+      "timelinePlaceholder": "Quand souhaitez-vous démarrer ?",
+      "timelineAsap": "Dès que possible",
+      "timeline2weeks": "Sous 2 semaines",
+      "timeline1month": "Sous 1 mois",
+      "timelineFlexible": "Flexible",
+      "message": "Votre besoin",
+      "messagePlaceholder": "Objectif, contexte, contraintes…",
+      "submit": "Obtenir mon devis",
+      "submitting": "Envoi en cours…",
+      "successTitle": "Demande bien reçue",
+      "success": "Merci. On revient vers vous rapidement avec la suite — périmètre, délais et investissement.",
+      "successWhatsapp": "Accélérer sur WhatsApp",
+      "successAgain": "Envoyer un autre message",
+      "error": "Envoi impossible pour le moment. Réessayez ou contactez-nous directement sur WhatsApp."
     },
     "whatsapp": "WhatsApp"
   },
   "footer": {
     "rights": "Tous droits réservés.",
-    "tagline": "Digital qui livre — Kinshasa."
+    "tagline": "Société de solutions digitales — Kinshasa, RDC. On livre.",
+    "digital": "Digital · 089",
+    "garage": "Garage · 082"
+  },
+  "garage": {
+    "label": "Garage 3G AUTO",
+    "title": "Notre garage : électronique, mécanique de pointe et carrosserie",
+    "lead": "Un atelier intégré à 3G DIGITAL SOLUTIONS. On diagnostique, on répare, on remet en état — avec les outils et les process des véhicules d’aujourd’hui.",
+    "banner": "Atelier · Électronique · Mécanique · Carrosserie",
+    "homeCta": "Découvrir le garage",
+    "whyLabel": "Pourquoi 3G AUTO",
+    "whyTitle": "Un garage équipé pour les véhicules d’aujourd’hui",
+    "whyLead": "Plus qu’un coup de clé : lecture des systèmes, réparation ciblée, finition carrosserie.",
+    "ctaTitle": "Un véhicule à diagnostiquer, réparer ou remettre en état ?",
+    "ctaLead": "Décrivez le problème. On revient avec un devis atelier clair.",
+    "ctaPrimary": "Demander un devis garage",
+    "ctaWhatsapp": "Écrire sur WhatsApp",
+    "brandsCta": "Voir les marques",
+    "brandsLabel": "Marques prises en charge",
+    "brandsTitle": "Japonaises, européennes, américaines et chinoises",
+    "brandsLead": "L’atelier intervient sur un large parc : Toyota, Hyundai, Mercedes, mais aussi BYD, Geely, Chery, Haval, Jetour, Changan et d’autres marques chinoises.",
+    "pillarsLabel": "Atelier",
+    "pillarsTitle": "Électronique, mécanique de pointe et carrosserie",
+    "galleryLabel": "Véhicules",
+    "galleryTitle": "Des voitures que l’on diagnostique, répare et remet en état",
+    "slides": {
+      "lc300": "Toyota Land Cruiser 300",
+      "prado": "Toyota Land Cruiser Prado",
+      "patrol": "Nissan Patrol",
+      "t2": "Jetour T2",
+      "escalade": "Cadillac Escalade",
+      "rangeSport": "Range Rover Sport",
+      "lc70": "Toyota Land Cruiser 70",
+      "grSport": "Toyota Land Cruiser GR Sport",
+      "bronco": "Ford Bronco Sport",
+      "offroad212": "212 · 4x4",
+      "mercedesCla": "Mercedes-Benz CLA",
+      "atelier": "Atelier · mécanique"
+    },
+    "pillars": {
+      "01": {
+        "title": "Électronique automobile",
+        "text": "Scanners OBD2 Autel et autres marques, programmation de clés, checking des calculateurs, mises à jour des systèmes embarqués."
+      },
+      "02": {
+        "title": "Mécanique de pointe",
+        "text": "Interventions mécaniques avec les nouvelles technologies : diagnostic précis, réparation ciblée, moins d’approximations."
+      },
+      "03": {
+        "title": "Carrosserie",
+        "text": "Remise en état, tôlerie et finition : le véhicule retrouve une présentation propre, alignée sur le travail mécanique."
+      }
+    },
+    "points": {
+      "01": {
+        "title": "Diagnostic avant travaux",
+        "text": "On lit le véhicule, on explique, puis on intervient. Pas de réparation au hasard."
+      },
+      "02": {
+        "title": "Outils de nouvelle génération",
+        "text": "Scanners multi-marques et process atelier adaptés aux calculateurs et systèmes récents."
+      },
+      "03": {
+        "title": "Devis et facture atelier",
+        "text": "Documents garage séparés : plaque, véhicule, pièces et main-d’œuvre, design atelier."
+      },
+      "04": {
+        "title": "Un interlocuteur 3G",
+        "text": "Le garage fait partie de la même société. Un contact, un suivi, une restitution claire."
+      }
+    }
   },
   "billing": {
     "title": "Espace facturation",
@@ -166,5 +424,245 @@
     "password": "Mot de passe",
     "submit": "Se connecter",
     "back": "Retour au site"
+  },
+  "industrial": {
+    "metaTitle": "3G INDUSTRIAL ENGINEERING — Maintenance machines industrielles Kinshasa",
+    "metaDescription": "Maintenance, diagnostic, réparation et installation de machines industrielles à Kinshasa et en RDC : CNC, laser, plasma, broderie, impression grand format et textile.",
+    "eyebrow": "3G INDUSTRIAL ENGINEERING",
+    "signature": "ENGINEERING THE FUTURE OF INDUSTRIAL PRODUCTION.",
+    "heroTitle": "MAINTENANCE ET INGÉNIERIE DES MACHINES INDUSTRIELLES",
+    "heroLead": "Solutions professionnelles pour la réparation, la maintenance, l'installation et le support technique des machines industrielles.",
+    "heroSecondary": "Nous maintenons votre production industrielle grâce à des diagnostics professionnels, une expertise technique et des solutions de maintenance fiables.",
+    "heroAlt": "Technicien intervenant sur une imprimante grand format industrielle",
+    "ctaExplore": "EXPLORER NOS SERVICES",
+    "ctaAssist": "DEMANDER UNE ASSISTANCE TECHNIQUE",
+    "specializations": {
+      "maintenance": "Maintenance industrielle",
+      "diagnostics": "Diagnostic machines",
+      "engineering": "Ingénierie technique",
+      "restoration": "Remise en état des équipements"
+    },
+    "expertiseLabel": "Domaines d'expertise",
+    "expertiseTitle": "Machines industrielles prises en charge",
+    "expertiseLead": "Broderie, CNC, laser, plasma, impression grand format, textile et équipements auxiliaires : un accompagnement technique pour les entreprises, imprimeries, ateliers et centres de production.",
+    "photoNote": "Les photographies illustrent des familles d'équipements. Elles ne présentent pas des réalisations de 3G DIGITAL SOLUTIONS.",
+    "viewDetails": "Consulter les détails",
+    "hideDetails": "Masquer les détails",
+    "brands": "Marques et systèmes",
+    "types": "Types",
+    "interventions": "Interventions",
+    "requestSupport": "Demander une intervention",
+    "categories": {
+      "embroidery": {
+        "title": "Machines à broder industrielles",
+        "lead": "Diagnostic, maintenance et remise en service des machines mono-tête, multi-têtes et grande capacité."
+      },
+      "cnc": {
+        "title": "Routeurs CNC et machines d'usinage",
+        "lead": "Contrôleurs, servomoteurs, broches, calibration et maintenance mécanique et électronique."
+      },
+      "laser": {
+        "title": "Découpe et gravure laser industrielles",
+        "lead": "Sources laser, optiques, refroidissement, contrôleurs et calibration des systèmes CO2 et fibre."
+      },
+      "plasma": {
+        "title": "Plasma CNC et découpe métal",
+        "lead": "Tables de découpe, torches, alimentations, moteurs et configuration des systèmes CNC."
+      },
+      "print": {
+        "title": "Impression grand format et bannières",
+        "lead": "Têtes d'impression, circuits d'encre, pompes, chauffe, déplacement et logiciels RIP."
+      },
+      "textile": {
+        "title": "Machines textile et DTF industrielles",
+        "lead": "DTF, DTG, sublimation, presses à chaud, découpe textile et systèmes de poudre."
+      },
+      "finishing": {
+        "title": "Finition et équipements auxiliaires",
+        "lead": "Plastifieuses, massicots, plotters, compresseurs, groupes froids, extraction et filtration."
+      }
+    },
+    "servicesLabel": "Services techniques",
+    "servicesTitle": "Un accompagnement technique complet",
+    "servicesLead": "Du diagnostic à la remise en service, chaque intervention est cadrée, expliquée et validée avec le client.",
+    "services": {
+      "diagnostics": {
+        "title": "Diagnostic des machines industrielles",
+        "text": "Identification des défauts mécaniques, électroniques ou logiciels avant toute intervention."
+      },
+      "preventive": {
+        "title": "Maintenance préventive",
+        "text": "Contrôles planifiés pour limiter les arrêts et préserver la disponibilité des équipements."
+      },
+      "corrective": {
+        "title": "Maintenance corrective",
+        "text": "Réparation ciblée après identification de la panne et validation du périmètre."
+      },
+      "electronic": {
+        "title": "Réparation électronique",
+        "text": "Cartes, alimentations, drivers et systèmes de commande des machines de production."
+      },
+      "mechanical": {
+        "title": "Réparation mécanique",
+        "text": "Axes, transmissions, moteurs, guidages et organes mécaniques soumis à l'usure."
+      },
+      "cncConfig": {
+        "title": "Configuration CNC",
+        "text": "Paramétrage des contrôleurs, logiciels et axes selon la machine et le process."
+      },
+      "laser": {
+        "title": "Maintenance des systèmes laser",
+        "text": "Sources, optiques, alignement, refroidissement et réglages de production."
+      },
+      "installation": {
+        "title": "Installation de machines",
+        "text": "Mise en place, raccordements techniques, configuration et essais de fonctionnement."
+      },
+      "restoration": {
+        "title": "Remise en état d'équipements",
+        "text": "Évaluation des machines immobilisées et préparation d'un plan de remise en service."
+      },
+      "spareParts": {
+        "title": "Remplacement de pièces",
+        "text": "Identification et remplacement des composants nécessaires à la remise en état."
+      },
+      "training": {
+        "title": "Formation technique",
+        "text": "Transmission des consignes d'exploitation et de maintenance de premier niveau."
+      },
+      "contracts": {
+        "title": "Contrats de maintenance industrielle",
+        "text": "Suivi régulier des équipements selon les besoins de production du client."
+      }
+    },
+    "restorationLabel": "Remise en service",
+    "restorationTitle": "VOTRE MACHINE EST À L'ARRÊT ? NOUS POUVONS VOUS AIDER.",
+    "restorationLead": "Que votre machine industrielle soit hors service depuis des mois ou des années, notre équipe technique peut évaluer son état, identifier les défauts et examiner la possibilité de la remettre en condition opérationnelle.",
+    "restorationAlt": "Atelier CNC avec routeur industriel",
+    "restorationCta": "DEMANDER UN DIAGNOSTIC MACHINE",
+    "restorationPoints": {
+      "stopped": "Machines immobilisées",
+      "legacy": "Machines anciennes",
+      "imported": "Machines importées",
+      "parts": "Machines dont les pièces sont difficiles à trouver",
+      "full": "Machines nécessitant une remise en service complète"
+    },
+    "catalogLabel": "Catalogue",
+    "catalogTitle": "Rechercher une machine prise en charge",
+    "catalogLead": "Filtrez par marque, modèle, catégorie ou technologie, consultez la fiche technique, puis demandez une intervention.",
+    "catalogSearch": "Marque ou modèle",
+    "catalogSearchPlaceholder": "Ex. Trotec, Speedy, DXTECH…",
+    "catalogCategory": "Catégorie",
+    "catalogTechnology": "Technologie",
+    "catalogAll": "Toutes",
+    "catalogCount": "{count} machine(s) correspondante(s)",
+    "catalogEmpty": "Aucune machine ne correspond à cette recherche. Vous pouvez tout de même décrire votre équipement dans le formulaire.",
+    "viewSheet": "Voir la fiche technique",
+    "hideSheet": "Masquer la fiche",
+    "requestIntervention": "Demander une intervention",
+    "technologies": {
+      "embroidery": "Broderie",
+      "cnc-router": "CNC Router",
+      "cnc-milling": "Usinage CNC",
+      "co2-laser": "Laser CO2",
+      "fiber-laser": "Laser fibre",
+      "laser-marking": "Marquage laser",
+      "plasma": "Plasma CNC",
+      "oxyfuel": "Oxycoupage",
+      "solvent": "Solvant",
+      "eco-solvent": "Éco-solvant",
+      "uv": "UV",
+      "latex": "Latex",
+      "dtf": "DTF",
+      "dtg": "DTG",
+      "sublimation": "Sublimation",
+      "finishing": "Finition"
+    },
+    "processLabel": "Processus",
+    "processTitle": "Cinq étapes pour une intervention claire",
+    "process": {
+      "01": {
+        "title": "CONTACT INITIAL",
+        "text": "Le client décrit son problème et fournit les informations de sa machine."
+      },
+      "02": {
+        "title": "DIAGNOSTIC TECHNIQUE",
+        "text": "Identification des problèmes mécaniques, électroniques ou logiciels."
+      },
+      "03": {
+        "title": "PROPOSITION TECHNIQUE",
+        "text": "Présentation du diagnostic, des solutions et du devis."
+      },
+      "04": {
+        "title": "RÉPARATION ET MAINTENANCE",
+        "text": "Exécution des interventions après validation du client."
+      },
+      "05": {
+        "title": "ESSAIS ET LIVRAISON",
+        "text": "Tests de fonctionnement, vérification technique et remise de la machine."
+      }
+    },
+    "formLabel": "Demande d'intervention",
+    "formTitle": "Décrire la machine et le problème",
+    "formLead": "Le formulaire enregistre la demande pour l'équipe technique. Joignez des photos ou documents si vous en disposez.",
+    "form": {
+      "companyName": "Nom de l'entreprise",
+      "contactPerson": "Personne de contact",
+      "phone": "Téléphone",
+      "whatsapp": "WhatsApp",
+      "email": "E-mail",
+      "country": "Pays",
+      "countryDefault": "République démocratique du Congo",
+      "city": "Ville",
+      "category": "Catégorie de machine",
+      "brand": "Marque",
+      "model": "Modèle",
+      "serial": "Numéro de série",
+      "year": "Année de fabrication",
+      "machineStatus": "Statut de la machine",
+      "problem": "Description du problème",
+      "urgency": "Niveau d'urgence",
+      "photos": "Photos de la machine",
+      "photosHint": "Jusqu'à 8 photos JPG, PNG ou WEBP, 8 Mo chacune.",
+      "documents": "Vidéos ou documents techniques",
+      "documentsHint": "Jusqu'à 3 fichiers PDF, MP4, MOV ou WEBM, 20 Mo chacun.",
+      "select": "Sélectionner",
+      "status": {
+        "stopped": "Complètement à l'arrêt",
+        "problems": "Fonctionne avec des problèmes",
+        "preventive": "Nécessite une maintenance préventive",
+        "installation": "Nécessite une installation",
+        "restoration": "Nécessite une remise en service complète"
+      },
+      "urgencyLevels": {
+        "normal": "Normale",
+        "urgent": "Urgente",
+        "critical": "Critique"
+      },
+      "required": "Ce champ est obligatoire.",
+      "invalidEmail": "Indiquez une adresse e-mail valide.",
+      "invalidPhone": "Indiquez un numéro valide.",
+      "invalidYear": "Indiquez une année à 4 chiffres.",
+      "tooManyPhotos": "Vous pouvez joindre 8 photos au maximum.",
+      "invalidPhoto": "Format photo non accepté.",
+      "photoTooLarge": "Chaque photo doit faire 8 Mo ou moins.",
+      "tooManyDocs": "Vous pouvez joindre 3 fichiers au maximum.",
+      "invalidDoc": "Format de document ou vidéo non accepté.",
+      "docTooLarge": "Chaque fichier doit faire 20 Mo ou moins.",
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours…",
+      "successTitle": "Demande enregistrée",
+      "success": "Votre demande d'intervention a été reçue. L'équipe technique reviendra vers vous avec la suite.",
+      "successWhatsapp": "Préciser sur WhatsApp",
+      "successAgain": "Envoyer une autre demande",
+      "error": "La demande n'a pas pu être enregistrée. Réessayez ou contactez-nous directement.",
+      "rateLimited": "Trop de demandes en peu de temps. Patientez une minute puis réessayez.",
+      "problemShort": "Décrivez le problème en quelques phrases."
+    },
+    "contactLabel": "Assistance",
+    "contactTitle": "BESOIN D'UN SUPPORT TECHNIQUE INDUSTRIEL PROFESSIONNEL ?",
+    "contactLead": "Notre équipe technique est prête à vous accompagner pour le diagnostic, la maintenance, la réparation et l'installation de vos équipements industriels.",
+    "contactCta": "Demander une intervention",
+    "phone": "Téléphone"
   }
 }

@@ -26,6 +26,7 @@ const documentItem = vine.object({
 
 export const documentValidator = vine.create({
   type: vine.enum(['FACTURE', 'PRO_FORMA'] as const),
+  workspace: vine.enum(['digital', 'garage'] as const).optional(),
   currency: vine.enum(['USD', 'CDF'] as const).optional(),
   clientId: vine.number().optional(),
   client: vine.object(clientFields).optional(),
@@ -48,6 +49,13 @@ export const documentValidator = vine.create({
       paymentTerms: vine.string().optional(),
       executionDelay: vine.string().optional(),
       clientReference: vine.string().optional(),
+      vehiclePlate: vine.string().optional(),
+      vehicleBrand: vine.string().optional(),
+      vehicleModel: vine.string().optional(),
+      vehicleYear: vine.string().optional(),
+      vehicleMileage: vine.string().optional(),
+      vehicleVin: vine.string().optional(),
+      interventionType: vine.string().optional(),
     })
     .optional(),
 })
@@ -58,7 +66,7 @@ export const companySettingsValidator = vine.create({
   address: vine.string().trim().maxLength(255).optional(),
   city: vine.string().trim().maxLength(100).optional(),
   country: vine.string().trim().maxLength(100).optional(),
-  phone: vine.string().trim().maxLength(50).optional(),
+  phone: vine.string().trim().maxLength(80).optional(),
   email: vine.string().email().maxLength(254).optional(),
   website: vine.string().trim().maxLength(255).optional(),
   rccm: vine.string().trim().maxLength(100).optional(),

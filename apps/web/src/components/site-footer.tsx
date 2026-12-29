@@ -14,6 +14,11 @@ export async function SiteFooter() {
         <div className="space-y-4">
           <BrandLogo />
           <p className="max-w-sm text-sm leading-relaxed text-silver">{t('tagline')}</p>
+          <div className="space-y-1 text-xs leading-relaxed text-muted">
+            <p>RCCM : {company.rccm}</p>
+            <p>ID.NAT : {company.idNat}</p>
+            <p>N° IMPÔT : {company.taxId}</p>
+          </div>
         </div>
 
         <div>
@@ -24,6 +29,12 @@ export async function SiteFooter() {
             </Link>
             <Link href="/services" className="hover:text-white">
               {nav('services')}
+            </Link>
+            <Link href="/garage" className="hover:text-white">
+              {nav('garage')}
+            </Link>
+            <Link href="/industriel" className="hover:text-white">
+              {nav('industrial')}
             </Link>
             <Link href="/realisations" className="hover:text-white">
               {nav('works')}
@@ -40,17 +51,22 @@ export async function SiteFooter() {
             <a href={`mailto:${company.email}`} className="hover:text-white">
               {company.email}
             </a>
-            {company.phones.map((phone, index) => (
-              <a
-                key={phone}
-                href={`https://wa.me/${company.whatsappNumbers[index].replace(/\D/g, '')}`}
-                target="_blank"
-                rel="noreferrer"
-                className="hover:text-white"
-              >
-                {phone} · WhatsApp
-              </a>
-            ))}
+            <a
+              href={`https://wa.me/${company.digitalWhatsapp.replace(/\D/g, '')}`}
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-white"
+            >
+              {t('digital')} · {company.digitalPhone}
+            </a>
+            <a
+              href={`https://wa.me/${company.garageWhatsapp.replace(/\D/g, '')}`}
+              target="_blank"
+              rel="noreferrer"
+              className="hover:text-white"
+            >
+              {t('garage')} · {company.garagePhone}
+            </a>
             <p>{company.address.fr}</p>
             <Link href="/facturation" className="pt-2 text-blue-hi hover:text-white">
               {nav('billing')}

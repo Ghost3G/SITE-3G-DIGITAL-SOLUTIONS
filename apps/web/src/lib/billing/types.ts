@@ -1,5 +1,6 @@
 export type DocType = 'PRO_FORMA' | 'FACTURE';
 export type Currency = 'USD' | 'CDF';
+export type BillingWorkspace = 'digital' | 'garage';
 
 export type LineItem = {
   id: string;
@@ -19,14 +20,26 @@ export type ClientInfo = {
   reference: string;
 };
 
+export type VehicleInfo = {
+  plate: string;
+  brand: string;
+  model: string;
+  year: string;
+  mileage: string;
+  vin: string;
+};
+
 export type BillingDocument = {
   id: string;
+  workspace: BillingWorkspace;
   type: DocType;
   number: string;
   date: string;
   validityDays: number;
   currency: Currency;
   client: ClientInfo;
+  vehicle: VehicleInfo;
+  interventionType: string;
   subject: string;
   items: LineItem[];
   discountPercent: number;
@@ -41,12 +54,14 @@ export type BillingDocument = {
 };
 
 export type CompanyProfile = {
+  workspace: BillingWorkspace;
   companyName: string;
   legalName: string;
   address: string;
   phone: string;
   email: string;
   tagline: string;
+  activity: string;
   validatorName: string;
   rccm: string;
   idNat: string;
@@ -59,3 +74,7 @@ export type CompanyProfile = {
   defaultTaxPercent: number;
   defaultValidityDays: number;
 };
+
+export function emptyVehicle(): VehicleInfo {
+  return { plate: '', brand: '', model: '', year: '', mileage: '', vin: '' };
+}

@@ -6,6 +6,8 @@ type ContactPayload = {
   email?: string;
   phone?: string;
   company?: string;
+  service?: string;
+  timeline?: string;
   message?: string;
   /** Honeypot — must stay empty */
   website?: string;
@@ -61,6 +63,8 @@ export async function POST(request: Request) {
   const email = String(body.email || '').trim().slice(0, 190);
   const phone = String(body.phone || '').trim().slice(0, 60);
   const org = String(body.company || '').trim().slice(0, 120);
+  const service = String(body.service || '').trim().slice(0, 80);
+  const timeline = String(body.timeline || '').trim().slice(0, 40);
   const message = String(body.message || '').trim().slice(0, 4000);
 
   if (!name || !email || !message || !isValidEmail(email)) {
@@ -78,6 +82,8 @@ export async function POST(request: Request) {
     `E-mail : ${email}`,
     phone ? `Téléphone : ${phone}` : null,
     org ? `Entreprise : ${org}` : null,
+    service ? `Service : ${service}` : null,
+    timeline ? `Délai souhaité : ${timeline}` : null,
     ``,
     `Message :`,
     message,
@@ -89,7 +95,16 @@ export async function POST(request: Request) {
     if (process.env.NODE_ENV === 'production') {
       return NextResponse.json({ ok: false, error: 'mail_unconfigured' }, { status: 503 });
     }
-    console.info('[contact:dev]', { to, name, email, phone, org, message: message.slice(0, 500) });
+    console.info('[contact:dev]', {
+      to,
+      name,
+      email,
+      phone,
+      org,
+      service,
+      timeline,
+      message: message.slice(0, 500),
+    });
     return NextResponse.json({ ok: true, mode: 'dev-log' });
   }
 

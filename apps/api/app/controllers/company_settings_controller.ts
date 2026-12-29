@@ -3,8 +3,9 @@ import CompanySetting from '#models/company_setting'
 import { companySettingsValidator } from '#validators/billing'
 
 export default class CompanySettingsController {
-  async show({ response }: HttpContext) {
-    const settings = await CompanySetting.current()
+  async show({ request, response }: HttpContext) {
+    const workspace = CompanySetting.normalizeWorkspace(request.input('workspace'))
+    const settings = await CompanySetting.current(workspace)
     if (!settings) {
       return response.notFound({ message: 'Company settings not configured' })
     }
@@ -12,7 +13,8 @@ export default class CompanySettingsController {
   }
 
   async update({ request, response }: HttpContext) {
-    const settings = await CompanySetting.current()
+    const workspace = CompanySetting.normalizeWorkspace(request.input('workspace'))
+    const settings = await CompanySetting.current(workspace)
     if (!settings) {
       return response.notFound({ message: 'Company settings not configured' })
     }

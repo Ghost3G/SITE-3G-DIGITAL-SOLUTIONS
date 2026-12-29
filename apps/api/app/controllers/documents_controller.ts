@@ -1,5 +1,6 @@
 import type { HttpContext } from '@adonisjs/core/http'
 import Document from '#models/document'
+import CompanySetting from '#models/company_setting'
 import { documentValidator } from '#validators/billing'
 import {
   cancelDocument,
@@ -27,6 +28,9 @@ export default class DocumentsController {
       if (value) query.where(filter, value)
     }
 
+    const workspace = CompanySetting.normalizeWorkspace(request.input('workspace'))
+    query.where('workspace', workspace)
+
     const paginated = await query.paginate(page, limit)
     return {
       meta: paginated.getMeta(),
@@ -44,6 +48,7 @@ export default class DocumentsController {
       const user = auth.getUserOrFail()
       const document = await createDocument({
         type: payload.type as DocumentType,
+        workspace: CompanySetting.normalizeWorkspace(payload.workspace),
         currency: (payload.currency as Currency | undefined) || undefined,
         clientId: payload.clientId,
         client: payload.client,

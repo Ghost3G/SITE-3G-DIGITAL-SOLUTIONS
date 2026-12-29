@@ -1,5 +1,6 @@
-import type { BillingDocument, CompanyProfile, Currency, DocType } from './types';
-import { defaultCompany, emptyLine } from './defaults';
+import type { BillingDocument, BillingWorkspace, CompanyProfile, Currency, DocType } from './types';
+import { emptyVehicle } from './types';
+import { emptyLine, profileFor } from './defaults';
 import { uid } from './calc';
 
 const TOKEN_KEY = '3gds_token';
@@ -23,6 +24,7 @@ export function clearToken() {
 
 type ApiDoc = {
   id: number;
+  workspace?: BillingWorkspace;
   type: DocType;
   status: BillingDocument['status'];
   number: string | null;
@@ -40,6 +42,13 @@ type ApiDoc = {
     paymentTerms?: string;
     executionDelay?: string;
     clientReference?: string;
+    vehiclePlate?: string;
+    vehicleBrand?: string;
+    vehicleModel?: string;
+    vehicleYear?: string;
+    vehicleMileage?: string;
+    vehicleVin?: string;
+    interventionType?: string;
   };
   client: {
     id: number;
@@ -104,9 +113,13 @@ export async function logoutApi() {
   }
 }
 
-export async function fetchCompanySettings(): Promise<CompanyProfile> {
+export async function fetchCompanySettings(
+  workspace: BillingWorkspace = 'digital',
+): Promise<CompanyProfile> {
+  const fallback = profileFor(workspace);
   try {
     const raw = await apiFetch<{
+      workspace?: BillingWorkspace;
       companyName: string;
       legalName: string | null;
       address: string | null;
@@ -122,35 +135,37 @@ export async function fetchCompanySettings(): Promise<CompanyProfile> {
       defaultCurrency: Currency;
       defaultPaymentTermsDays: number;
       invoiceFooter: string | null;
-    }>('/company-settings');
+    }>(`/company-settings?workspace=${workspace}`);
 
     return {
-      ...defaultCompany,
-      companyName: raw.companyName || defaultCompany.companyName,
-      legalName: raw.legalName || raw.companyName || defaultCompany.legalName,
-      address: raw.address || defaultCompany.address,
-      phone: raw.phone || defaultCompany.phone,
-      email: raw.email || defaultCompany.email,
-      rccm: raw.rccm || defaultCompany.rccm,
-      idNat: raw.idNat || defaultCompany.idNat,
-      taxId: raw.taxId || defaultCompany.taxId,
-      invoicePrefix: raw.invoicePrefix || defaultCompany.invoicePrefix,
-      proformaPrefix: raw.proformaPrefix || defaultCompany.proformaPrefix,
-      bankName: raw.bankName || defaultCompany.bankName,
-      bankAccount: raw.bankAccount || defaultCompany.bankAccount,
-      defaultCurrency: raw.defaultCurrency || defaultCompany.defaultCurrency,
-      defaultValidityDays: raw.defaultPaymentTermsDays || defaultCompany.defaultValidityDays,
-      tagline: defaultCompany.tagline,
-      validatorName: defaultCompany.validatorName,
-      defaultTaxPercent: defaultCompany.defaultTaxPercent,
+      ...fallback,
+      workspace,
+      companyName: raw.companyName || fallback.companyName,
+      legalName: raw.legalName || raw.companyName || fallback.legalName,
+      address: raw.address || fallback.address,
+      phone: raw.phone || fallback.phone,
+      email: raw.email || fallback.email,
+      rccm: raw.rccm || fallback.rccm,
+      idNat: raw.idNat || fallback.idNat,
+      taxId: raw.taxId || fallback.taxId,
+      invoicePrefix: raw.invoicePrefix || fallback.invoicePrefix,
+      proformaPrefix: raw.proformaPrefix || fallback.proformaPrefix,
+      bankName: raw.bankName || fallback.bankName,
+      bankAccount: raw.bankAccount || fallback.bankAccount,
+      defaultCurrency: raw.defaultCurrency || fallback.defaultCurrency,
+      defaultValidityDays: raw.defaultPaymentTermsDays || fallback.defaultValidityDays,
+      tagline: fallback.tagline,
+      activity: fallback.activity,
+      validatorName: fallback.validatorName,
+      defaultTaxPercent: fallback.defaultTaxPercent,
     };
   } catch {
-    return defaultCompany;
+    return fallback;
   }
 }
 
 export async function saveCompanySettings(profile: CompanyProfile) {
-  return apiFetch('/company-settings', {
+  return apiFetch(`/company-settings?workspace=${profile.workspace}`, {
     method: 'PUT',
     body: JSON.stringify({
       companyName: profile.companyName,
@@ -184,6 +199,7 @@ export function apiDocToLocal(doc: ApiDoc): BillingDocument {
   const meta = doc.meta || {};
   return {
     id: String(doc.id),
+    workspace: doc.workspace === 'garage' ? 'garage' : 'digital',
     type: doc.type,
     number: doc.number || `BROUILLON-${doc.id}`,
     date: String(doc.issueDate).slice(0, 10),
@@ -197,6 +213,15 @@ export function apiDocToLocal(doc: ApiDoc): BillingDocument {
       email: doc.client?.email || '',
       reference: meta.clientReference || doc.client?.taxId || '',
     },
+    vehicle: {
+      plate: meta.vehiclePlate || '',
+      brand: meta.vehicleBrand || '',
+      model: meta.vehicleModel || '',
+      year: meta.vehicleYear || '',
+      mileage: meta.vehicleMileage || '',
+      vin: meta.vehicleVin || '',
+    },
+    interventionType: meta.interventionType || '',
     subject: meta.subject || '',
     items:
       doc.items?.length > 0
@@ -227,6 +252,7 @@ export function apiDocToLocal(doc: ApiDoc): BillingDocument {
 function localToPayload(doc: BillingDocument) {
   return {
     type: doc.type,
+    workspace: doc.workspace,
     currency: doc.currency,
     issueDate: doc.date,
     notes: doc.notes,
@@ -262,12 +288,19 @@ function localToPayload(doc: BillingDocument) {
       paymentTerms: doc.paymentTerms,
       executionDelay: doc.executionDelay,
       clientReference: doc.client.reference,
+      vehiclePlate: doc.vehicle?.plate,
+      vehicleBrand: doc.vehicle?.brand,
+      vehicleModel: doc.vehicle?.model,
+      vehicleYear: doc.vehicle?.year,
+      vehicleMileage: doc.vehicle?.mileage,
+      vehicleVin: doc.vehicle?.vin,
+      interventionType: doc.interventionType,
     },
   };
 }
 
-export async function listDocuments(): Promise<BillingDocument[]> {
-  const res = await apiFetch<{ data: ApiDoc[] }>('/documents?limit=100');
+export async function listDocuments(workspace: BillingWorkspace = 'digital'): Promise<BillingDocument[]> {
+  const res = await apiFetch<{ data: ApiDoc[] }>(`/documents?limit=100&workspace=${workspace}`);
   return (res.data || []).map(apiDocToLocal);
 }
 
@@ -310,8 +343,10 @@ export async function convertDocument(id: string): Promise<BillingDocument> {
 }
 
 export function createLocalDraft(type: DocType, company: CompanyProfile): BillingDocument {
+  const garage = company.workspace === 'garage';
   return {
     id: uid('draft'),
+    workspace: company.workspace,
     type,
     number: 'BROUILLON',
     date: new Date().toISOString().slice(0, 10),
@@ -325,13 +360,15 @@ export function createLocalDraft(type: DocType, company: CompanyProfile): Billin
       email: '',
       reference: '',
     },
+    vehicle: emptyVehicle(),
+    interventionType: garage ? 'Diagnostic / réparation' : '',
     subject: '',
     items: [emptyLine()],
     discountPercent: 0,
     taxPercent: company.defaultTaxPercent,
     taxName: 'TVA',
-    paymentTerms: '100 % à la commande',
-    executionDelay: 'Selon planning convenu',
+    paymentTerms: garage ? '50 % à l’entrée, solde à la restitution' : '100 % à la commande',
+    executionDelay: garage ? 'Selon diagnostic atelier' : 'Selon planning convenu',
     notes: '',
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),

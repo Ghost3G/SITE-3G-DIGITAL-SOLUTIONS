@@ -1,44 +1,68 @@
 'use client';
 
 import { useState } from 'react';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
+import { usePathname } from '@/i18n/navigation';
 import { company } from '@/lib/company';
 
 export function WhatsAppFab() {
   const t = useTranslations('contact');
+  const pathname = usePathname();
+  const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
+  const garage = pathname === '/garage' || pathname.startsWith('/garage/');
+  const industrial = pathname === '/industriel' || pathname.startsWith('/industriel/');
+  const lines = garage
+    ? [{ label: t('garagePhone'), phone: company.garagePhone, wa: company.garageWhatsapp }]
+    : industrial
+      ? [{ label: t('digitalPhone'), phone: company.digitalPhone, wa: company.digitalWhatsapp }]
+      : [
+        { label: t('digitalPhone'), phone: company.digitalPhone, wa: company.digitalWhatsapp },
+        { label: t('garagePhone'), phone: company.garagePhone, wa: company.garageWhatsapp },
+      ];
 
   return (
-    <div className="fixed bottom-5 right-5 z-40 flex flex-col items-end gap-2">
-      {open ? (
-        <div className="mb-1 flex flex-col gap-2 rounded-xl border border-white/10 bg-graphite-2/95 p-3 shadow-[0_16px_50px_rgba(0,0,0,0.45)] backdrop-blur">
-          {company.phones.map((phone, index) => {
-            const wa = company.whatsappNumbers[index];
-            return (
+    <div className="fixed bottom-20 right-5 z-40 flex flex-col items-end gap-2 lg:bottom-5">
+      <AnimatePresence>
+        {open ? (
+          <motion.div
+            className="mb-1 flex flex-col gap-2 rounded-xl border border-white/10 bg-graphite-2/95 p-3 shadow-[0_16px_50px_rgba(0,0,0,0.45)] backdrop-blur"
+            initial={reduce ? false : { opacity: 0, y: 12, scale: 0.94 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            exit={reduce ? undefined : { opacity: 0, y: 8, scale: 0.96 }}
+            transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
+          >
+            {lines.map((line) => (
               <a
-                key={phone}
-                href={`https://wa.me/${wa.replace(/\D/g, '')}`}
+                key={line.phone}
+                href={`https://wa.me/${line.wa.replace(/\D/g, '')}`}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-md bg-blue px-3 py-2 text-sm font-bold text-white transition hover:bg-blue-hi"
               >
                 <WhatsAppIcon />
-                {phone}
+                {line.label} · {line.phone}
               </a>
-            );
-          })}
-        </div>
-      ) : null}
+            ))}
+          </motion.div>
+        ) : null}
+      </AnimatePresence>
 
-      <button
+      <motion.button
         type="button"
         onClick={() => setOpen((v) => !v)}
         className="wa-float inline-flex items-center gap-2 rounded-full bg-blue px-4 py-3 text-sm font-bold text-white shadow-[0_10px_40px_rgba(37,99,235,0.45)] transition hover:bg-blue-hi"
         aria-expanded={open}
+        initial={reduce ? false : { opacity: 0, y: 24, scale: 0.9 }}
+        animate={{ opacity: 1, y: 0, scale: 1 }}
+        whileHover={reduce ? undefined : { scale: 1.05 }}
+        whileTap={reduce ? undefined : { scale: 0.96 }}
+        transition={{ type: 'spring', stiffness: 320, damping: 20 }}
       >
         <WhatsAppIcon />
         {t('whatsapp')}
-      </button>
+      </motion.button>
     </div>
   );
 }

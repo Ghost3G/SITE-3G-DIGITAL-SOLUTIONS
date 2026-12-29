@@ -7,6 +7,7 @@ import {
   lineTotal,
 } from '@/lib/billing/calc';
 import type { BillingDocument, CompanyProfile } from '@/lib/billing/types';
+import { GarageDocumentPreview } from '@/components/billing/garage-document-preview';
 
 type Props = {
   doc: BillingDocument;
@@ -14,6 +15,9 @@ type Props = {
 };
 
 export function DocumentPreview({ doc, company }: Props) {
+  if (company.workspace === 'garage' || doc.workspace === 'garage') {
+    return <GarageDocumentPreview doc={doc} company={company} />;
+  }
   const totals = computeTotals(doc.items, doc.discountPercent, doc.taxPercent);
   const title = doc.type === 'FACTURE' ? 'FACTURE' : 'PRO FORMA';
   const subtitle = doc.type === 'FACTURE' ? 'DOCUMENT COMMERCIAL' : 'OFFRE COMMERCIALE';
@@ -55,7 +59,11 @@ export function DocumentPreview({ doc, company }: Props) {
             <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#2563eb]">Émis par</p>
             <p className="mt-2 text-sm font-bold">{company.legalName}</p>
             <p className="mt-1 text-xs leading-relaxed text-[#64748b]">{company.address}</p>
-            <p className="mt-1 text-xs text-[#64748b]">{company.phone}</p>
+            {company.phone.split(/\s*\/\s*/).map((phone) => (
+              <p key={phone} className="mt-0.5 text-xs text-[#64748b]">
+                {phone}
+              </p>
+            ))}
             <p className="text-xs text-[#64748b]">{company.email}</p>
             <div className="mt-2 space-y-0.5 text-[11px] leading-relaxed text-[#64748b]">
               <p>RCCM : {company.rccm}</p>
@@ -169,18 +177,33 @@ export function DocumentPreview({ doc, company }: Props) {
         </div>
 
         <div className="mt-8 grid gap-4 sm:grid-cols-2">
-          <div className="min-h-28 rounded-md border border-dashed border-[#cbd5e1] p-4">
+          <div className="min-h-36 rounded-md border border-dashed border-[#cbd5e1] p-4">
             <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#64748b]">
               Accord du client
             </p>
-            <p className="mt-8 text-xs text-[#94a3b8]">Signature &amp; date</p>
+            <p className="mt-12 text-xs text-[#94a3b8]">Signature &amp; date</p>
           </div>
-          <div className="min-h-28 rounded-md border border-dashed border-[#cbd5e1] p-4">
+          <div className="relative min-h-36 overflow-hidden rounded-md border border-dashed border-[#cbd5e1] p-4">
             <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#64748b]">
               Validation 3G
             </p>
-            <p className="mt-3 text-sm font-semibold">{company.validatorName}</p>
-            <p className="mt-6 text-xs text-[#94a3b8]">Signature &amp; cachet</p>
+            <p className="mt-2 text-sm font-semibold text-[#0f172a]">{company.validatorName}</p>
+            <div className="relative mt-2 flex min-h-[7.5rem] items-end justify-between gap-2">
+              <Image
+                src="/brand/signature-kota.png"
+                alt="Signature KOTA"
+                width={180}
+                height={90}
+                className="relative z-10 h-16 w-auto object-contain object-left sm:h-[4.5rem]"
+              />
+              <Image
+                src="/brand/cachet-3g-humide.png"
+                alt="Cachet 3G DIGITAL SOLUTIONS"
+                width={120}
+                height={120}
+                className="absolute -bottom-1 right-0 z-0 h-[6.5rem] w-[6.5rem] rotate-[-8deg] object-contain opacity-90 mix-blend-multiply"
+              />
+            </div>
           </div>
         </div>
 

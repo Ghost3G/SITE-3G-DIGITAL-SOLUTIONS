@@ -2,9 +2,14 @@ import { setRequestLocale } from 'next-intl/server';
 import { Hero } from '@/components/hero';
 import {
   AboutTeaser,
+  AudiencesPreview,
   ContactTeaser,
+  DesignShowcase,
   ExpertiseMarquee,
+  FaqPreview,
+  GarageShowcase,
   ProcessPreview,
+  SectorsStrip,
   ServicesPreview,
   WhyPreview,
   WorksPreview,
@@ -20,11 +25,16 @@ export default async function HomePage({ params }: Props) {
     <>
       <Hero />
       <ExpertiseMarquee />
-      <AboutTeaser />
+      <AudiencesPreview />
       <ServicesPreview />
+      <GarageShowcase />
+      <DesignShowcase />
+      <AboutTeaser />
+      <SectorsStrip />
       <WorksPreview />
       <WhyPreview />
       <ProcessPreview />
+      <FaqPreview />
       <ContactTeaser />
     </>
   );

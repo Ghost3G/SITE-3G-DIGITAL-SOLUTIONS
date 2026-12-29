@@ -29,6 +29,13 @@ type MetaInput = {
   paymentTerms?: string
   executionDelay?: string
   clientReference?: string
+  vehiclePlate?: string
+  vehicleBrand?: string
+  vehicleModel?: string
+  vehicleYear?: string
+  vehicleMileage?: string
+  vehicleVin?: string
+  interventionType?: string
 }
 
 type DocumentPayload = {
@@ -47,6 +54,7 @@ type DocumentPayload = {
   items: ItemInput[]
   meta?: MetaInput
   createdBy?: number | null
+  workspace?: 'digital' | 'garage'
 }
 
 function round2(value: number) {
@@ -220,6 +228,7 @@ export async function createDocument(payload: DocumentPayload) {
     terms: payload.terms ?? payload.meta?.paymentTerms ?? null,
     exchangeRate: payload.exchangeRate ?? null,
     createdBy: payload.createdBy ?? null,
+    workspace: payload.workspace === 'garage' ? 'garage' : 'digital',
   })
 
   await syncItems(document, payload.items)
@@ -290,17 +299,19 @@ export async function issueDocument(documentId: number) {
     throw new Error('Only draft documents can be issued')
   }
 
-  const settings = await CompanySetting.current()
+  const workspace = document.workspace === 'garage' ? 'garage' : 'digital'
+  const settings = await CompanySetting.current(workspace)
   const year = DateTime.now().year
   const prefix =
     document.type === DocumentType.FACTURE
-      ? settings?.invoicePrefix || 'FAC'
-      : settings?.proformaPrefix || 'PRO'
+      ? settings?.invoicePrefix || (workspace === 'garage' ? 'GAT' : 'FAC')
+      : settings?.proformaPrefix || (workspace === 'garage' ? 'GAD' : 'PRO')
 
   let lastError: unknown
   for (let attempt = 0; attempt < 5; attempt++) {
     try {
       const last = await Document.query()
+        .where('workspace', workspace)
         .where('type', document.type)
         .where('year', year)
         .whereNotNull('sequence')
@@ -355,6 +366,7 @@ export async function convertDocument(documentId: number, userId?: number | null
   const { text, meta } = decodeNotes(source.notes)
   const invoice = await createDocument({
     type: DocumentType.FACTURE,
+    workspace: source.workspace === 'garage' ? 'garage' : 'digital',
     currency: source.currency as Currency,
     clientId: source.clientId,
     issueDate: DateTime.now().toISODate() || undefined,
@@ -392,6 +404,7 @@ export function serializeDocument(document: Document) {
   const { text, meta } = decodeNotes(document.notes)
   return {
     id: document.id,
+    workspace: document.workspace || 'digital',
     type: document.type,
     status: document.status,
     number: document.number,

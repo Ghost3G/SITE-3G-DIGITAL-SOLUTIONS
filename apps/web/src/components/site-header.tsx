@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { useLocale, useTranslations } from 'next-intl';
 import { BrandLogo } from '@/components/brand-logo';
 import { Link, usePathname } from '@/i18n/navigation';
@@ -9,6 +10,8 @@ import clsx from 'clsx';
 const links = [
   { href: '/a-propos', key: 'about' },
   { href: '/services', key: 'services' },
+  { href: '/garage', key: 'garage' },
+  { href: '/industriel', key: 'industrial' },
   { href: '/realisations', key: 'works' },
   { href: '/pourquoi-nous', key: 'why' },
   { href: '/contact', key: 'contact' },
@@ -18,6 +21,7 @@ export function SiteHeader() {
   const t = useTranslations('nav');
   const locale = useLocale();
   const pathname = usePathname();
+  const reduce = useReducedMotion();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -33,7 +37,7 @@ export function SiteHeader() {
   return (
     <header
       className={clsx(
-        'fixed inset-x-0 top-0 z-50 transition-colors duration-300',
+        'fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-300',
         scrolled || open ? 'border-b border-white/10 bg-graphite/90 backdrop-blur-md' : 'bg-transparent',
       )}
     >
@@ -45,8 +49,9 @@ export function SiteHeader() {
             <Link
               key={link.href}
               href={link.href}
+              data-active={pathname === link.href}
               className={clsx(
-                'text-sm font-medium tracking-wide transition-colors',
+                'nav-link text-sm font-medium tracking-wide transition-colors',
                 pathname === link.href ? 'text-white' : 'text-silver hover:text-white',
               )}
             >
@@ -79,38 +84,52 @@ export function SiteHeader() {
           >
             <span className="sr-only">Menu</span>
             <div className="flex w-4 flex-col gap-1">
-              <span className={clsx('h-0.5 bg-white transition', open && 'translate-y-1.5 rotate-45')} />
-              <span className={clsx('h-0.5 bg-white transition', open && 'opacity-0')} />
-              <span className={clsx('h-0.5 bg-white transition', open && '-translate-y-1.5 -rotate-45')} />
+              <span className={clsx('h-0.5 bg-white transition duration-300', open && 'translate-y-1.5 rotate-45')} />
+              <span className={clsx('h-0.5 bg-white transition duration-300', open && 'opacity-0')} />
+              <span className={clsx('h-0.5 bg-white transition duration-300', open && '-translate-y-1.5 -rotate-45')} />
             </div>
           </button>
         </div>
       </div>
 
-      {open && (
-        <div className="border-t border-white/10 bg-graphite/95 px-4 py-6 lg:hidden">
-          <div className="container-site flex flex-col gap-4">
-            {links.map((link) => (
+      <AnimatePresence>
+        {open ? (
+          <motion.div
+            className="overflow-hidden border-t border-white/10 bg-graphite/95 lg:hidden"
+            initial={reduce ? false : { height: 0, opacity: 0 }}
+            animate={{ height: 'auto', opacity: 1 }}
+            exit={reduce ? undefined : { height: 0, opacity: 0 }}
+            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+          >
+            <div className="container-site flex flex-col gap-4 px-4 py-6">
+              {links.map((link, index) => (
+                <motion.div
+                  key={link.href}
+                  initial={reduce ? false : { opacity: 0, x: -12 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: 0.04 * index, duration: 0.35 }}
+                >
+                  <Link
+                    href={link.href}
+                    onClick={() => setOpen(false)}
+                    className="text-base font-medium text-white"
+                  >
+                    {t(link.key)}
+                  </Link>
+                </motion.div>
+              ))}
               <Link
-                key={link.href}
-                href={link.href}
+                href={pathname || '/'}
+                locale={otherLocale}
                 onClick={() => setOpen(false)}
-                className="text-base font-medium text-white"
+                className="text-sm font-semibold uppercase tracking-wider text-orange"
               >
-                {t(link.key)}
+                {otherLocale.toUpperCase()}
               </Link>
-            ))}
-            <Link
-              href={pathname || '/'}
-              locale={otherLocale}
-              onClick={() => setOpen(false)}
-              className="text-sm font-semibold uppercase tracking-wider text-orange"
-            >
-              {otherLocale.toUpperCase()}
-            </Link>
-          </div>
-        </div>
-      )}
+            </div>
+          </motion.div>
+        ) : null}
+      </AnimatePresence>
     </header>
   );
 }

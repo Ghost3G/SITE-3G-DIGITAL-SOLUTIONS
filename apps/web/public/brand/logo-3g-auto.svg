@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 72" role="img" aria-label="3G AUTO">
+  <g fill="none" stroke="#60A5FA" stroke-width="2.2">
+    <path d="M18 18h28c8.5 0 14 4.8 14 12.2 0 5.2-2.8 9-7.4 10.8 5.4 1.6 8.6 5.8 8.6 11.4C61.2 60.6 54.4 66 45.2 66H18"/>
+    <path d="M78 24.5c-4.2-4.4-10.2-6.7-17.2-6.7C48.2 17.8 40 26.4 40 38.8S48.4 60 60.8 60c6.6 0 12.2-2.2 16.2-6.2"/>
+    <path d="M77 42.5H62.5"/>
+  </g>
+  <path d="M98 18h2.2v48H98z" fill="#60A5FA"/>
+  <text x="116" y="40" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="6" fill="#FFFFFF">AUTO</text>
+  <text x="116" y="56" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="500" letter-spacing="3.2" fill="#93C5FD">ATELIER AUTOMOBILE</text>
+</svg>

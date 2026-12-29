@@ -35,7 +35,7 @@ export default function BillingLoginPage() {
       if (!token) throw new Error('auth');
 
       setToken(token);
-      router.push('/facturation/dashboard');
+      router.push('/facturation/espace');
     } catch {
       setError('Identifiants invalides ou API indisponible.');
     } finally {

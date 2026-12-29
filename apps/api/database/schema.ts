@@ -91,7 +91,7 @@ export class ClientSchema extends BaseModel {
 }
 
 export class CompanySettingSchema extends BaseModel {
-  static $columns = ['address', 'bankAccount', 'bankName', 'city', 'companyName', 'country', 'createdAt', 'defaultCurrency', 'defaultPaymentTermsDays', 'defaultTaxId', 'email', 'id', 'idNat', 'invoiceFooter', 'invoicePrefix', 'legalName', 'logoPath', 'phone', 'proformaPrefix', 'rccm', 'taxId', 'updatedAt', 'website'] as const
+  static $columns = ['address', 'bankAccount', 'bankName', 'city', 'companyName', 'country', 'createdAt', 'defaultCurrency', 'defaultPaymentTermsDays', 'defaultTaxId', 'email', 'id', 'idNat', 'invoiceFooter', 'invoicePrefix', 'legalName', 'logoPath', 'phone', 'proformaPrefix', 'rccm', 'taxId', 'updatedAt', 'website', 'workspace'] as const
   $columns = CompanySettingSchema.$columns
   @column()
   declare address: string | null
@@ -139,6 +139,8 @@ export class CompanySettingSchema extends BaseModel {
   declare updatedAt: DateTime | null
   @column()
   declare website: string | null
+  @column()
+  declare workspace: string
 }
 
 export class DocumentItemSchema extends BaseModel {
@@ -196,7 +198,7 @@ export class DocumentTaxSchema extends BaseModel {
 }
 
 export class DocumentSchema extends BaseModel {
-  static $columns = ['amountPaid', 'cancelledAt', 'clientId', 'convertedFromId', 'createdAt', 'createdBy', 'currency', 'discountTotal', 'dueDate', 'exchangeRate', 'id', 'issueDate', 'issuedAt', 'notes', 'number', 'paymentStatus', 'sequence', 'status', 'subtotal', 'taxTotal', 'terms', 'total', 'type', 'updatedAt', 'year'] as const
+  static $columns = ['amountPaid', 'cancelledAt', 'clientId', 'convertedFromId', 'createdAt', 'createdBy', 'currency', 'discountTotal', 'dueDate', 'exchangeRate', 'id', 'issueDate', 'issuedAt', 'notes', 'number', 'paymentStatus', 'sequence', 'status', 'subtotal', 'taxTotal', 'terms', 'total', 'type', 'updatedAt', 'workspace', 'year'] as const
   $columns = DocumentSchema.$columns
   @column()
   declare amountPaid: number
@@ -246,6 +248,8 @@ export class DocumentSchema extends BaseModel {
   declare type: string
   @column.dateTime({ autoCreate: true, autoUpdate: true })
   declare updatedAt: DateTime | null
+  @column()
+  declare workspace: string
   @column()
   declare year: number | null
 }
